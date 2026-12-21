@@ -1,0 +1,31 @@
+{
+  "name": "playwright-ts-qa-portfolio",
+  "version": "1.0.0",
+  "description": "End-to-end test automation framework using Playwright and TypeScript with Page Object Model, custom fixtures, and GitHub Actions CI.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "qa-automation",
+    "end-to-end-testing",
+    "page-object-model"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.1.2"
+  }
+}

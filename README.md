@@ -46,10 +46,12 @@ playwright-ts-qa-portfolio/
 │   └── fixtures.ts
 │
 ├── pages/
-│    └── LoginPage.ts
+│   ├── LoginPage.ts
+│   └── InventoryPage.ts
 │
 ├── tests/
-│   └── login.spec.ts
+│   ├── login.spec.ts
+│   └── inventory.spec.ts
 │
 ├── playwright.config.ts
 ├── package.json
@@ -173,7 +175,7 @@ Test cases are grouped by application functionality to improve readability, main
 ## Roadmap
 
 - [x] Login
-- [ ] Inventory
+- [x] Inventory
 - [ ] Cart
 - [ ] Checkout
 

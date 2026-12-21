@@ -1,5 +1,7 @@
 # Playwright TypeScript QA Automation Framework
 
+[![Playwright Tests](https://github.com/vishnumj005/playwright-ts-qa-portfolio/actions/workflows/playwright.yml/badge.svg?branch=main)](https://github.com/vishnumj005/playwright-ts-qa-portfolio/actions/workflows/playwright.yml)
+
 A UI test automation framework built using **Playwright and TypeScript**, following the **Page Object Model (POM)** design pattern.
 
 This project demonstrates reusable test architecture, custom fixtures, cross-browser testing, and Continuous Integration using GitHub Actions.
@@ -177,7 +179,7 @@ Test cases are grouped by application functionality to improve readability, main
 
 ## Author
 
-**Vishnu**
+**Vishnu MJ**
 
 QA Automation Engineer | Playwright | TypeScript
 
